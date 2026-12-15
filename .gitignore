@@ -1,0 +1,11 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+venv/
+__pycache__/
+*.py[cod]
+
+# Test & runtime outputs
+.pytest_cache/
+output/
