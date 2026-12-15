@@ -4,6 +4,9 @@ An AI-powered multi-agent content research, strategy, writing, fact-checking, an
 
 ---
 
+🚀 **Live App:** [Open Live App](https://research-content-creation-cyvnzlyxonyygu3pehscua.streamlit.app/)
+💻 **Repo:** [View on GitHub](https://github.com/MaryamArif85/Research-Content-Creation)
+
 ## Architecture & Agent Workflow
 
 The platform runs a sequential 5-agent pipeline on a user-supplied topic (for example, `"Impact of Artificial Intelligence in Healthcare"`):
