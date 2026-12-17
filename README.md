@@ -4,6 +4,7 @@ An AI-powered multi-agent content research, strategy, writing, fact-checking, an
 
 ---
 
+![CI/CD Pipeline](https://github.com/MaryamArif85/Research-Content-Creation/actions/workflows/ci-cd.yml/badge.svg)
 🚀 **Live App:** [Open Live App](https://research-content-creation-cyvnzlyxonyygu3pehscua.streamlit.app/)
 💻 **Repo:** [View on GitHub](https://github.com/MaryamArif85/Research-Content-Creation)
 
@@ -119,4 +120,4 @@ Research&ContentCreation/
 
 1. **GitHub:** Ensure `.env` and `venv/` are ignored via `.gitignore`, then push your repository to `main`.
 2. **Streamlit Community Cloud:** Create a new app pointing to `app.py` on `main`, and add `GROQ_API_KEY_1`, `GROQ_API_KEY_2`, `GEMINI_API_KEY_1`, and `GEMINI_API_KEY_2` under **Advanced settings → Secrets**.
-3. **CI/CD:** Use GitHub Actions (`.github/workflows/ci.yml`) to run `pytest -v -m "not live"` automatically on pushes and pull requests to `main`.
+3. **CI/CD:** GitHub Actions (`.github/workflows/ci-cd.yml`) automatically runs `pytest -v` on pushes and pull requests to `main`. Streamlit Community Cloud automatically redeploys the live app after every push to `main`.
